@@ -1,0 +1,6 @@
+51005acbb71455ace61a4cd30caca6a9ba67f0d3a33691bdc63b27f3827861a8  boot/b863-portb/portb.dtb
+c5f211a3786274387e5f41e975c512ca731dd739a5d2ed2f066df30ea53b1255  boot/b863-portb/vmlinuz-6.18.64-ophub
+de1f87901e95353d3822052c0e02d5ed41ff22aa680e8f0d0169e071b85e8125  boot/b863-portb/uInitrd-6.18.64-ophub
+ad11ea2aa9686b354a39dd249144bff88b9bf4accfce2c8a89dc0f8c45738b09  lib/modules/6.18.64-ophub/kernel/drivers/net/wireless/uwe5622/tty-sdio/sprdbt_tty.ko
+e3b20b984b03cde31d4cbe5ae88907d7ebe985ac264d4d677756c98345154ada  lib/modules/6.18.64-ophub/kernel/drivers/net/wireless/uwe5622/unisocwifi/sprdwl_ng.ko
+479136862e8805cb103245e70ca79738fe4ec8023c4004b98ac3317a55eee1c3  lib/modules/6.18.64-ophub/kernel/drivers/net/wireless/uwe5622/unisocwcn/uwe5621_bsp_sdio.ko

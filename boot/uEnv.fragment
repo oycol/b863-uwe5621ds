@@ -1,0 +1,3 @@
+LINUX=/b863-portb/vmlinuz-6.18.64-ophub
+INITRD=/b863-portb/uInitrd-6.18.64-ophub
+FDT=/b863-portb/portb.dtb

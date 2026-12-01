@@ -1,0 +1,16 @@
+[Unit]
+Description=B863AV Port B UWE5621DS Wi-Fi (DAT1)
+ConditionKernelVersion==6.18.64-ophub
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/bin/sh -ec 'for i in $$(seq 1 20); do for d in /sys/bus/sdio/devices/*; do case "$$(readlink -f "$$d")" in */ffe05000.mmc:slot@1/*:1) exit 0;; esac; done; sleep 1; done; exit 1'
+ExecStart=/usr/sbin/modprobe uwe5621_bsp_sdio sdio_host=ffe05000.mmc:slot@1 irq_type=1
+ExecStart=/usr/sbin/modprobe sprdwl_ng
+ExecStart=/usr/bin/test -d /sys/class/net/wlan0
+RemainAfterExit=yes
+TimeoutStartSec=50s
+
+[Install]
+WantedBy=multi-user.target
